@@ -1,0 +1,50 @@
+#footer {
+
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 70px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+
+.temples {
+    h2 {
+        color: white;
+    }
+    p {
+        color: white;
+    }
+}
+
+.islands {
+    h2 {
+        color: white;
+    }
+    p {
+        color: white;
+    }
+}
+
+.rivers {
+    h2 {
+        color: white;
+    }
+    p {
+        color: white;
+    }
+}
